@@ -115,7 +115,7 @@ Los diagramas de clases, casos de uso, historias de usuario, diseños/prototipos
 
 El proyecto conserva el repositorio Git recibido y su remoto:
 
-`https://github.com/Tupaginaweb9/proyecto-jdbc-mascotas-pino`
+`https://github.com/Cat09noir/PROYECTO`
 
 Después de revisar los cambios, ejecutar desde la raíz:
 
