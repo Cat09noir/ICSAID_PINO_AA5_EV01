@@ -5,6 +5,4 @@ Proyecto: Mascotas Pino – Servicio web de registro e inicio de sesión.
 Aprendiz: Icsaid Andrey Pino Vanegas.
 
 Repositorio GitHub configurado en el proyecto:
-https://github.com/Cat09noir/PROYECTO
-
-Nota: Los cambios de esta evidencia deben publicarse con git push desde el equipo del aprendiz. Verificar en GitHub que el commit de AA5-EV01 aparezca en el repositorio.
+https://github.com/Cat09noir/ICSAID_PINO_AA5_EV01
