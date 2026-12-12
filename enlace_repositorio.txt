@@ -1,10 +1,10 @@
-EVIDENCIA GA7-220501096-AA4-EV03
-Componente front-end del proyecto formativo y proyectos de clase.
+EVIDENCIA GA7-220501096-AA5-EV01
+Diseño y desarrollo de servicios web - caso.
 
-Proyecto: Mascotas Pino – Front-End React integrado con Java/JDBC.
+Proyecto: Mascotas Pino – Servicio web de registro e inicio de sesión.
 Aprendiz: Icsaid Andrey Pino Vanegas.
 
-Repositorio GitHub:
-https://github.com/Tupaginaweb9/proyecto-jdbc-mascotas-pino
+Repositorio GitHub configurado en el proyecto:
+https://github.com/Cat09noir/PROYECTO
 
-Nota: El repositorio indicado corresponde al remoto configurado en el proyecto recibido. Los cambios de esta evidencia deben publicarse con git push desde el equipo del aprendiz para que queden visibles en GitHub.
+Nota: Los cambios de esta evidencia deben publicarse con git push desde el equipo del aprendiz. Verificar en GitHub que el commit de AA5-EV01 aparezca en el repositorio.

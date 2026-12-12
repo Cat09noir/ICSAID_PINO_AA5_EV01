@@ -127,3 +127,50 @@ git push origin main
 ```
 
 El `git push` requiere conexión a GitHub y autorización de la cuenta propietaria. Verificar en GitHub que el nuevo commit aparezca publicado.
+
+
+## 10. Servicio web de registro e inicio de sesión – GA7-220501096-AA5-EV01
+
+Se agregó una API REST para registrar usuarios e iniciar sesión. El servicio utiliza Java 17, Jakarta Servlet, Gson, JDBC y la base de datos MySQL existente.
+
+### Recursos disponibles
+
+| Método | Ruta | Función |
+|---|---|---|
+| POST | `/api/auth/registro` | Registra un usuario con usuario y contraseña. |
+| POST | `/api/auth/login` | Comprueba las credenciales y devuelve el resultado de autenticación. |
+
+### Formato de la solicitud JSON
+
+```json
+{
+  "usuario": "usuario_prueba",
+  "contrasena": "clave123"
+}
+```
+
+El registro devuelve `Registro satisfactorio.`. El inicio de sesión devuelve `Autenticación satisfactoria` cuando las credenciales coinciden o `Error en la autenticación` cuando no coinciden. Las respuestas se entregan en JSON dentro de la propiedad `mensaje`.
+
+### Preparación
+
+1. Importar `database/db_mascotas_pino.sql` en phpMyAdmin. El script crea también la tabla `usuarios`.
+2. Verificar la conexión MySQL en `ConexionBD.java`.
+3. Ejecutar `mvn clean package` desde la raíz y desplegar `target/mascotas-pino.war` en Apache Tomcat 10.1 o superior.
+4. Probar los dos recursos con Postman usando método POST, encabezado `Content-Type: application/json` y el JSON anterior. Para el inicio de sesión, usar primero un usuario registrado.
+
+### Comentarios y seguridad
+
+El código incluye comentarios en las operaciones principales. Las contraseñas se almacenan como hash PBKDF2-HMAC-SHA256 con sal aleatoria; no se guardan en texto plano.
+
+### Control de versiones de la evidencia
+
+El proyecto conserva Git y el remoto configurado: `https://github.com/Cat09noir/PROYECTO`. Para publicar los cambios, ejecutar desde la raíz del proyecto:
+
+```bash
+git status
+git add .
+git commit -m "Agrega servicio web de registro e inicio de sesion AA5-EV01"
+git push origin main
+```
+
+El envío a GitHub debe realizarse con la cuenta autorizada del repositorio.

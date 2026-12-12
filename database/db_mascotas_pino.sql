@@ -35,3 +35,14 @@ INSERT INTO productos (nombre, id_categoria, descripcion, precio, stock, imagen)
 SELECT 'Pechera para perro', 6, 'Pechera resistente para perros.', 45000.00, 15,
        'https://via.placeholder.com/400x300?text=Pecheras'
 WHERE NOT EXISTS (SELECT 1 FROM productos WHERE nombre = 'Pechera para perro');
+
+
+-- Tabla para el registro y la autenticación de usuarios del servicio web.
+CREATE TABLE IF NOT EXISTS usuarios (
+    id INT NOT NULL AUTO_INCREMENT,
+    usuario VARCHAR(60) NOT NULL,
+    clave_hash VARCHAR(255) NOT NULL,
+    sal VARCHAR(100) NOT NULL,
+    PRIMARY KEY (id),
+    UNIQUE KEY uq_usuarios_usuario (usuario)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
